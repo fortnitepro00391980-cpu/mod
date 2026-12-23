@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "shadowclient",
+  "version": "1.0.0",
+  "name": "Shadow Client",
+  "description": "Single-player cheat menu. Press C.",
+  "environment": "client",
+  "entrypoints": { "client": ["shadow.client.ShadowClient"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
